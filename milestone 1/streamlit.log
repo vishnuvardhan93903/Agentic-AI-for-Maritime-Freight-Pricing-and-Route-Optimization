@@ -1,0 +1,75 @@
+2026-07-09 07:01:44.578 Uvicorn server started on :::8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://10.226.15.182:8501
+  External URL: http://157.35.91.87:8501
+
+2026-07-09 07:01:52.224 An update to the [server] config option section was detected. To have these changes be reflected, please restart streamlit.
+2026-07-09 07:14:33.137 ::1:60766 - "GET / HTTP/1.1" 304
+2026-07-09 07:14:33.513 ::1:60766 - "GET /_stcore/health HTTP/1.1" 200
+2026-07-09 07:14:33.521 ::1:58220 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-07-09 07:14:33.559 ::1:53679 - "WebSocket /_stcore/stream" [accepted]
+2026-07-09 07:14:33.561 connection open
+C:\Users\acer\OneDrive\Documents\milestone\app.py:165: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "iat": datetime.datetime.utcnow(),
+C:\Users\acer\OneDrive\Documents\milestone\app.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "exp": datetime.datetime.utcnow() + datetime.timedelta(hours=2)
+C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 29 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 29 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-07-09 07:16:06.765 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-09 07:16:09.554 ::1:61271 - "GET /component/streamlit_option_menu.option_menu/index.html?streamlitUrl=http%3A%2F%2Flocalhost%3A8501%2F HTTP/1.1" 200
+2026-07-09 07:16:09.556 ::1:58511 - "GET /component/streamlit_option_menu.option_menu/index.html?streamlitUrl=http%3A%2F%2Flocalhost%3A8501%2F HTTP/1.1" 200
+2026-07-09 07:16:09.629 ::1:58511 - "GET /component/streamlit_option_menu.option_menu/css/app.1b9a5a45.css HTTP/1.1" 200
+2026-07-09 07:16:09.654 ::1:61271 - "GET /component/streamlit_option_menu.option_menu/css/chunk-vendors.083b1cc7.css HTTP/1.1" 200
+2026-07-09 07:16:09.656 ::1:61690 - "GET /component/streamlit_option_menu.option_menu/js/app.107b8ce3.js HTTP/1.1" 200
+2026-07-09 07:16:09.696 ::1:52598 - "GET /component/streamlit_option_menu.option_menu/js/chunk-vendors.f4d7cdd3.js HTTP/1.1" 200
+2026-07-09 07:16:09.870 ::1:52598 - "GET /component/streamlit_option_menu.option_menu/fonts/bootstrap-icons.cc1e5eda.woff2 HTTP/1.1" 200
+C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\site-packages\jwt\api_jwt.py:368: InsecureKeyLengthWarning: The HMAC key is 29 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+C:\Users\acer\OneDrive\Documents\milestone\app.py:184: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "iat": datetime.datetime.utcnow(),
+C:\Users\acer\OneDrive\Documents\milestone\app.py:185: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "exp": datetime.datetime.utcnow() + datetime.timedelta(minutes=OTP_EXPIRY_MINUTES)
+C:\Users\acer\AppData\Local\Programs\Python\Python313\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 29 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+2026-07-09 07:21:44.716 ::1:52652 - "GET /_stcore/health HTTP/1.1" 200
+2026-07-09 07:21:44.719 ::1:51343 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-07-09 07:21:44.727 ::1:55277 - "WebSocket /_stcore/stream" [accepted]
+2026-07-09 07:21:44.727 connection open
+2026-07-09 07:24:50.158 ::1:63178 - "GET /_stcore/health HTTP/1.1" 200
+2026-07-09 07:24:50.177 ::1:63178 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-07-09 07:24:50.270 ::1:53393 - "WebSocket /_stcore/stream" [accepted]
+2026-07-09 07:24:50.270 connection open
+2026-07-09 07:26:20.608 ::1:54113 - "GET /_stcore/health HTTP/1.1" 200
+2026-07-09 07:26:20.612 ::1:54271 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-07-09 07:26:20.676 ::1:59567 - "WebSocket /_stcore/stream" [accepted]
+2026-07-09 07:26:20.676 connection open
+2026-07-09 07:35:27.069 ::1:53824 - "GET / HTTP/1.1" 304
+2026-07-09 07:35:27.443 ::1:53824 - "GET /_stcore/health HTTP/1.1" 200
+2026-07-09 07:35:27.449 ::1:55661 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-07-09 07:35:27.481 ::1:62739 - "WebSocket /_stcore/stream" [accepted]
+2026-07-09 07:35:27.482 connection open
+C:\Users\acer\OneDrive\Documents\milestone\app.py:165: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "iat": datetime.datetime.utcnow(),
+C:\Users\acer\OneDrive\Documents\milestone\app.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "exp": datetime.datetime.utcnow() + datetime.timedelta(hours=2)
+2026-07-09 07:42:58.888 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-07-09 07:42:59.082 ::1:53547 - "GET /component/streamlit_option_menu.option_menu/index.html?streamlitUrl=http%3A%2F%2Flocalhost%3A8501%2F HTTP/1.1" 200
+2026-07-09 07:42:59.082 ::1:64081 - "GET /component/streamlit_option_menu.option_menu/index.html?streamlitUrl=http%3A%2F%2Flocalhost%3A8501%2F HTTP/1.1" 200
+2026-07-09 07:42:59.200 ::1:53547 - "GET /component/streamlit_option_menu.option_menu/css/chunk-vendors.083b1cc7.css HTTP/1.1" 200
+2026-07-09 07:42:59.201 ::1:64081 - "GET /component/streamlit_option_menu.option_menu/css/app.1b9a5a45.css HTTP/1.1" 200
+2026-07-09 07:42:59.258 ::1:62919 - "GET /component/streamlit_option_menu.option_menu/js/chunk-vendors.f4d7cdd3.js HTTP/1.1" 200
+2026-07-09 07:42:59.276 ::1:60528 - "GET /component/streamlit_option_menu.option_menu/js/app.107b8ce3.js HTTP/1.1" 200
+2026-07-09 07:42:59.471 ::1:62919 - "GET /component/streamlit_option_menu.option_menu/fonts/bootstrap-icons.cc1e5eda.woff2 HTTP/1.1" 200
